@@ -41,5 +41,11 @@ body {
 }
 
 .width-fix {
-  
+  width: 100%;
+  max-width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 16px;
+  padding-left: 16px;
+  box-sizing: border-box;
 }
