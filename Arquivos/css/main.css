@@ -63,6 +63,50 @@ body {
   border: none;
 }
 
+.restaurant-cards {
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-card,
+.infos-card {
+  box-sizing: border-box;
+  border-radius: 0;
+  padding: 16px;
+}
+
+.logo-card,
+.infos-card {
+  background-color: transparent;
+}
+
+.infos-card {
+  flex: 1;
+  color: var(--color-white);
+}
+
+.infos-card h1 {
+  margin: 0 0 12px;
+  color: var(--color-white);
+  font-size: 32px;
+  justify-content: center;
+}
+
+.info-sub {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-open {
+  margin: 0;
+  color: var(--color-white);
+}
+
+.link {
+  color: var(--color-white);
+}
+
 /*.width-fix {
   width: calc(100% - 20px);
   max-width: 800px;
@@ -70,11 +114,26 @@ body {
 } */
 
 .container-img {
-  width: 150px;
-  height: 100px;
+  width: 130px;
+  height: 130px;
   flex-shrink: 0;
   background-image: url("../img/logo1.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
+  position: relative;
+  top: -30px;
 }
+
+.infos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.infos-card h1 {
+  color: var(--color-white);
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "PoppinsMedium", "Rubik", sans-serif;
+}
+
