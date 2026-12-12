@@ -1,3 +1,7 @@
+a {
+  text-decoration: none;
+}
+
 @font-face {
   font-family: "PoppinsMedium";
   src: url("../fonts/Poppins-Medium.otf");
@@ -8,6 +12,10 @@
   src: url("../fonts/Poppins-Regular.otf");
 }
 
+text-decoration-none {
+  text-decoration: none;
+}
+
 :root {
   --color-background: #fdfdfb;
   --color-black: #212121;
@@ -15,7 +23,7 @@
   --color-text-out: #90908e;
   --color-primary: #1ad41a;
   --color-primary-out: #ddfa6f;
-  --color-secondary: #1d7c44;
+  --color-secondary: #008c45; /* Verde Bandeira */
   --color-white: #ffffff;
   --color-red: #e74c3c;
   --color-green: #2ecc71;
@@ -36,7 +44,7 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  height: 110px;
+  height: 180px;
   background-color: var(--color-secondary);
 }
 
@@ -48,4 +56,25 @@ body {
   padding-right: 16px;
   padding-left: 16px;
   box-sizing: border-box;
+}
+
+.card {
+  background-color: var(--color-secondary);
+  border: none;
+}
+
+/*.width-fix {
+  width: calc(100% - 20px);
+  max-width: 800px;
+  margin: 0px auto;
+} */
+
+.container-img {
+  width: 150px;
+  height: 100px;
+  flex-shrink: 0;
+  background-image: url("../img/logo1.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
