@@ -83,12 +83,13 @@ body {
 .infos-card {
   flex: 1;
   color: var(--color-white);
+  font-size: 100%;
 }
 
 .infos-card h1 {
   margin: 0 0 12px;
   color: var(--color-white);
-  font-size: 32px;
+  font-size: 30px;
   justify-content: center;
 }
 
@@ -132,19 +133,19 @@ body {
 }
 .infos-card h1 {
   color: var(--color-white);
-  font-size: 32px;
+  font-size: 50px;
   font-weight: bold;
   font-family: "PoppinsMedium", "Rubik", sans-serif;
 }
 
 b {
-  font-family: "Signatura", cursive;
-  font-weight: normal;
+  font-family: "Allura", cursive;
+  font-weight: 480;
 }
 
 @font-face {
-  font-family: "Signatura";
-  src: url("../fonts/SignaturaMonoline.ttf") format("truetype");
+  font-family: "Allura";
+  src: url("../fonts/Allura-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
