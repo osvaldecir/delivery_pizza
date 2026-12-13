@@ -18,8 +18,8 @@ text-decoration-none {
 
 :root {
   --color-background: #fdfdfb;
-  --color-black: #212121;
-  --color-text: #4f4f4f;
+  --color-black: #0f0f0f;
+  --color-text: #111111;
   --color-text-out: #90908e;
   --color-primary: #1ad41a;
   --color-primary-out: #ddfa6f;
@@ -137,6 +137,14 @@ body {
   font-family: "PoppinsMedium", "Rubik", sans-serif;
 }
 
-.b {
-  font-style: singnature;
+b {
+  font-family: "Signatura", cursive;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Signatura";
+  src: url("../fonts/SignaturaMonoline.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
 }
