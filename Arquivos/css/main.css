@@ -17,7 +17,7 @@ text-decoration-none {
 }
 
 :root {
-  --color-background: #fdfdfb;
+  --color-background: #f5faf7;
   --color-black: #0f0f0f;
   --color-text: #111111;
   --color-text-out: #90908e;
@@ -64,15 +64,17 @@ body {
 }
 
 .restaurant-cards {
+  display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
+  height: 180px;
 }
 
 .logo-card,
 .infos-card {
   box-sizing: border-box;
   border-radius: 0;
-  padding: 16px;
+  padding: 0;
 }
 
 .logo-card,
@@ -86,23 +88,19 @@ body {
   font-size: 100%;
 }
 
-.infos-card h1 {
-  margin: 0 0 12px;
-  color: var(--color-white);
-  font-size: 30px;
-  justify-content: center;
-}
-
 .info-sub {
   display: flex;
   align-items: center;
   gap: 16px;
+  justify-content: space-between;
 }
 
 .status-open {
-  margin: 0;
+  font-size: 14px;
+  margin-bottom: 0px;
   color: var(--color-white);
 }
+
 
 .link {
   color: var(--color-white);
@@ -115,16 +113,21 @@ body {
 } */
 
 .container-img {
-  width: 130px;
-  height: 130px;
+  width: 50px;
+  height: 50px;
   flex-shrink: 0;
   background-image: url("../img/logo1.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
-  position: relative;
-  top: -30px;
 }
+
+.img-pizza {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
 
 .infos {
   flex: 1;
@@ -132,8 +135,10 @@ body {
   flex-direction: column;
 }
 .infos-card h1 {
+  margin: 0 0 8px;
   color: var(--color-white);
-  font-size: 50px;
+  font-size: 80px;
+  line-height: 0.9;
   font-weight: bold;
   font-family: "PoppinsMedium", "Rubik", sans-serif;
 }
@@ -148,4 +153,67 @@ b {
   src: url("../fonts/Allura-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
+}
+
+.status-open.closed {
+  font-size: 14px;
+  margin-bottom: 0px;
+  color: var(--color-red);
+}
+
+.link {
+  font-size: 14px;
+  color: var(--color-white) !important;
+}
+
+.section.categoria{
+  position: static;  /*mantem no topo*/
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background-color: var(--color-background);
+  width: 100%;
+  padding: 16px 0;
+}
+
+.conteiner-menu {
+  margin-bottom: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  padding-bottom: 05px;
+  padding-top: 05px;
+  padding-left: 16px;
+}
+
+.item.categoria{
+  flex: none;
+
+
+}
+
+h2 {
+  font-size: 50px;
+}
+
+.titulo-pizzas {
+  margin: 0;
+  color: inherit;
+  font-family: "PoppinsMedium", "Rubik", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.btn-white {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-black);
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
 }
