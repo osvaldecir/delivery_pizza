@@ -1,21 +1,34 @@
+/* Remove o sublinhado padrão dos links. */
 a {
   text-decoration: none;
 }
 
+/* Registra a fonte Poppins Medium para uso no site. */
 @font-face {
-  font-family: "PoppinsMedium";
-  src: url("../fonts/Poppins-Medium.otf");
+  font-family: "Monoline Signature";
+  src: url("../fonts/Monoline Signature.ttf") format("truetype");
 }
 
+/* Registra a fonte Poppins Regular para uso no site. */
 @font-face {
   font-family: "PoppinsRegular";
   src: url("../fonts/Poppins-Regular.otf");
 }
 
+/* Registra a fonte Monoline Signature para uso no site. */
+@font-face {
+  font-family: "Monoline Signature";
+  src: url("../fonts/Monoline Signature.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Define uma regra de decoração para elementos com a tag text-decoration-none. */
 text-decoration-none {
   text-decoration: none;
 }
 
+/* Guarda as cores reutilizadas pelo restante do CSS. */
 :root {
   --color-background: #f5faf7;
   --color-black: #0f0f0f;
@@ -31,6 +44,7 @@ text-decoration-none {
   --color-input: #f53c3c;
 }
 
+/* Define a fonte, o fundo, a cor do texto e o tamanho base da página. */
 html,
 body {
   font-family: "PoppinsRegular", "Rubik", sans-serif;
@@ -39,6 +53,7 @@ body {
   font-size: 16px;
 }
 
+/* Cria a faixa verde posicionada no topo da página. */
 .bg-top {
   position: absolute;
   top: 0;
@@ -48,6 +63,7 @@ body {
   background-color: var(--color-secondary);
 }
 
+/* Centraliza o conteúdo e limita sua largura máxima. */
 .width-fix {
   width: 100%;
   max-width: 1100px;
@@ -58,15 +74,27 @@ body {
   box-sizing: border-box;
 }
 
+/* Define o fundo padrão e remove a borda dos cartões Bootstrap. */
 .card {
   background-color: var(--color-secondary);
   border: none;
 }
 
+/* Reúne imagem e informações do produto em um único cartão. */
 .card.item-cardapio {
-  background-color: transparent;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 16px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-separate);
+  border: 2px solid #CD212A;
+  border-radius: 20px;
 }
 
+/* Formata o título da categoria, incluindo o texto em negrito. */
 .titulo-categoria,
 .titulo-categoria b {
   color: var(--color-black);
@@ -76,6 +104,7 @@ body {
   line-height: 1.3;
 }
 
+/* Formata o nome da pizza no cartão do cardápio. */
 .item-cardapio .name,
 .item-cardapio .name b {
   color: var(--color-black);
@@ -85,6 +114,7 @@ body {
   line-height: 1.3;
 }
 
+/* Organiza o logotipo e as informações do restaurante em linha. */
 .restaurant-cards {
   display: flex;
   align-items: center;
@@ -92,6 +122,7 @@ body {
   height: 150px;
 }
 
+/* Ajusta dimensões e espaçamento dos cartões do logotipo e das informações. */
 .logo-card,
 .infos-card {
   box-sizing: border-box;
@@ -99,17 +130,20 @@ body {
   padding: 0;
 }
 
+/* Deixa transparentes os cartões do logotipo e das informações. */
 .logo-card,
 .infos-card {
   background-color: transparent;
 }
 
+/* Faz o cartão de informações ocupar o espaço restante e define a cor do texto. */
 .infos-card {
   flex: 1;
   color: var(--color-white);
   font-size: 100%;
 }
 
+/* Alinha o status e o link de informações do restaurante. */
 .info-sub {
   display: flex;
   align-items: center;
@@ -118,6 +152,7 @@ body {
   width: 100%;
 }
 
+/* Define a aparência do indicador de restaurante aberto. */
 .status-open {
   font-size: 14px;
   margin-bottom: 0px;
@@ -125,16 +160,19 @@ body {
 }
 
 
+/* Define a cor padrão dos links do cabeçalho. */
 .link {
   color: var(--color-white);
 }
 
+/* Regras antigas de largura, atualmente desativadas por estarem comentadas. */
 /*.width-fix {
   width: calc(100% - 20px);
   max-width: 800px;
   margin: 0px auto;
 } */
 
+/* Exibe o logotipo do restaurante como imagem de fundo. */
 .container-img {
   width: 128px;
   height: 128px;
@@ -145,12 +183,14 @@ body {
   background-position: center;
 }
 
+/* Ajusta o tamanho e o recorte do ícone de pizza nas categorias. */
 .img-pizza {
   width: 14px;
   height: 14px;
   object-fit: contain;
 }
 
+/* Ajusta o tamanho e o recorte do ícone de bebidas nas categorias. */
 .img-bebidas {
   width: 14px;
   height: 14px;
@@ -158,11 +198,13 @@ body {
 }
 
 
+/* Organiza a área de informações em coluna e permite que ela se expanda. */
 .infos {
   flex: 1;
   display: flex;
   flex-direction: column;
 }
+/* Define o tamanho, a cor, a fonte e o espaçamento do título do restaurante. */
 .infos-card h1 {
   margin: 0 0 6px;
   color: var(--color-white);
@@ -173,29 +215,26 @@ body {
   margin: 0 0 8px 50px;
 }
 
+/* Aplica Monoline Signature aos textos marcados com <b>. */
 b {
-  font-family: "Allura", cursive;
+  font-family: "Monoline Signature", cursive;
   font-weight: 480;
 }
 
-@font-face {
-  font-family: "Allura";
-  src: url("../fonts/Allura-Regular.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-}
-
+/* Mostra o status fechado em vermelho. */
 .status-open.closed {
   font-size: 14px;
   margin-bottom: 0px;
   color: var(--color-red);
 }
 
+/* Define tamanho e cor do link no cabeçalho. */
 .link {
   font-size: 14px;
   color: var(--color-white) !important;
 }
 
+/* Define o posicionamento, o fundo e o espaçamento da seção de categorias. */
 .section.categoria{
   position: static;  /*mantem no topo*/
   top: 0;
@@ -206,6 +245,7 @@ b {
   padding: 16px 0;
 }
 
+/* Configura a área rolável que contém o menu de categorias. */
 .conteiner-menu {
   margin-bottom: 16px;
   overflow-x: auto;
@@ -216,16 +256,19 @@ b {
   padding-left: 16px;
 }
 
+/* Impede que os itens de categoria encolham dentro do menu. */
 .item.categoria{
   flex: none;
 
 
 }
 
+/* Define o tamanho base dos títulos h2. */
 h2 {
-  font-size: 50px;
+  font-size: 80px;
 }
 
+/* Formata os nomes das categorias de pizzas e bebidas. */
 .titulo-pizzas {
   margin: 0;
   color: inherit;
@@ -235,6 +278,7 @@ h2 {
   line-height: 1;
 }
 
+/* Estiliza os botões brancos, usados nos links das categorias. */
 .btn-white {
   display: inline-flex;
   align-items: center;
@@ -249,12 +293,14 @@ h2 {
   border: 1px solid var(--color-red);
 }
 
+/* Ajusta espaçamento e formato de elementos com a classe btm-sm. */
 .btm-sm {
   padding: 8px 13px;
   font-size: 16px;
   border-radius: 15px;
 }
 
+/* Muda a aparência do botão de categoria ao passar o mouse ou quando ativo. */
 .btn-white:hover,
 .btn-white.active {
   background: linear-gradient(90deg, #008c45, #CD212A);
@@ -262,27 +308,33 @@ h2 {
   border-color: #CD212A;
 }
 
+/* Remove o espaçamento horizontal extra da seção de categorias. */
 .categoria.width-fix {
   padding-right: 0;
   padding-left: 0;
 }
 
+/* Alinha os itens do menu de categorias horizontalmente. */
 .container-menu {
   display: flex;
   justify-content: flex-start;
   align-items: center;
 }
 
+/* Ajusta espaçamentos e tamanhos em telas com largura de até 1132px. */
 @media (max-width: 1132px) {
+  /* Adiciona margens laterais ao conteúdo em telas menores. */
   .width-fix {
     padding-right: 16px;
     padding-left: 16px;
   }
 
+  /* Reduz o espaço entre o logotipo e as informações no cabeçalho. */
   .restaurant-cards {
     gap: 16px;
   }
 
+  /* Reduz o tamanho do logotipo em telas menores. */
   .container-img {
     width: 112px;
     height: 112px;
@@ -291,27 +343,111 @@ h2 {
 
 
 
+/* Define o fundo branco dos cartões de produto. */
 .card-produto {
   background-color: #ffffff;
 }
 
+/* Remove a borda e mantém o cartão de produto branco. */
 .card.card-produto {
   background-color: #ffffff;
   border: none;
 }
 
+/* Define fundo branco e texto escuro no cartão e no corpo do produto. */
 .card.card-produto,
 .card-produto .card-body {
   background-color: #ffffff !important;
   color: #111111;
 }
 
+/* Define tamanho, corte, alinhamento e cantos arredondados da imagem do produto. */
 .container-img-produto {
   width: 120px;
   height: 120px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  flex-shrink: 0;
+  flex: none;
   border-radius: 20px;  
+
+}
+
+/* Ocupa o espaço restante do cartão com os dados do produto. */
+.infos-produto {
+  flex: 1;
+  min-width: 0;
+}
+
+.infos-produto .name {
+ font-family: "Signatura", cursive;
+  font-size: 80px; /* AUMENTE AQUI */
+  font-weight: normal;
+  margin-bottom: 0;
+}
+
+.name {
+  font-size: 30px;
+  font-weight: 800px;
+}
+
+p.name {
+  font-size: 50px !important;
+  font-weight: 500px !important;
+  font-family: "PoppinsMedium", sans-serif !important;
+}
+
+.container-grop .card {
+  padding: 15px ;
+  cursor: pointer;
+}
+
+.infos-produto {
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+}
+
+.infos-produto .name {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  margin-bottom: 0px;
+}
+
+/* Aplica Monoline Signature aos nomes dos produtos nos cartões. */
+.item-cardapio .infos-produto p.name,
+.item-cardapio .infos-produto p.name b {
+  font-family: "Monoline Signature", cursive !important;
+}
+
+.infos-produto p.name {
+  font-size: 80px !important;
+}
+
+
+
+.infos-produto .nome-pizza {
+  font-family: "Monoline Signature" !important;
+  font-size: 50px !important;
+  color: var(--color-red);
+  font-weight: 500 !important;
+}
+
+.infos-produto .description {
+  font-size: 14px;
+  color: var(--color-black);
+  margin-bottom: 8px;
+}
+
+.infos-produto .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: right;
+  
+}
+.infos-produto .price {
+  font-weight: 400;
 }
