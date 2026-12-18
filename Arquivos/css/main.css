@@ -451,3 +451,41 @@ justify-content: center;
 .infos-produto .price {
   font-weight: 400;
 }
+
+.menu-bottom {
+  position: fixed;
+  right: 0;
+  left: 0;
+  bottom: 10px;
+  width: calc(100% - 20px);
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  border-radius: 50px;
+  padding: 5px;
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); 
+  background-color: var(--color-green);
+  border: 1px solid #faf9f8;
+}
+
+.menu-bottom-item {
+  text-decoration: none!important;
+  color: var(--color-background) !important;
+  font-size: 14px;
+  flex: 1;
+  text-align: center;
+  padding: 12px 15px;
+}
+   
+.menu-bottom-item.active {
+  color: var(--color-black) !important;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); 
+  background-color: var(--color-primary);
+  border-radius: 50px;
+
+}
+  
