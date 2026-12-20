@@ -206,13 +206,13 @@ body {
 }
 /* Define o tamanho, a cor, a fonte e o espaçamento do título do restaurante. */
 .infos-card h1 {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   color: var(--color-white);
   font-size: clamp(48px, 6vw, 72px);
   line-height: 1;
   font-weight: bold;
   font-family: "PoppinsMedium", "Rubik", sans-serif; 
-  margin: 0 0 8px 50px;
+  text-align: center;
 }
 
 /* Aplica Monoline Signature aos textos marcados com <b>. */
