@@ -15,6 +15,13 @@ a {
   src: url("../fonts/Poppins-Regular.otf");
 }
 
+@font-face {
+  font-family: "PoppinsMedium";
+  src: url("../fonts/Poppins-Medium.otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* Registra a fonte Monoline Signature para uso no site. */
 @font-face {
   font-family: "Monoline Signature";
@@ -24,7 +31,7 @@ a {
 }
 
 /* Define uma regra de decoração para elementos com a tag text-decoration-none. */
-text-decoration-none {
+.text-decoration-none {
   text-decoration: none;
 }
 
@@ -93,9 +100,9 @@ body {
   width: 100%;
   padding: 16px;
   background-color: var(--color-white);
-  border: 1px solid var(--color-separate);
   border: 2px solid #CD212A;
   border-radius: 20px;
+  color: var(--color-text);
 }
 
 /* Formata o título da categoria, incluindo o texto em negrito. */
@@ -396,12 +403,12 @@ h2 {
 
 .name {
   font-size: 30px;
-  font-weight: 800px;
+  font-weight: 800;
 }
 
 p.name {
   font-size: 50px !important;
-  font-weight: 500px !important;
+  font-weight: 500 !important;
   font-family: "PoppinsMedium", sans-serif !important;
 }
 
@@ -537,4 +544,74 @@ justify-content: center;
   padding: 15px;
   font-size: 18px;
 
+}
+
+/* Cartão de detalhes do produto. */
+.pagina-produto {
+  min-height: 100vh;
+  padding: 12px;
+  background-color: #f6f7f4;
+}
+
+.produto-detalhe {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  overflow: hidden;
+  background-color: var(--color-white);
+  border-radius: 18px;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+}
+
+.produto-detalhe-imagem {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+}
+
+.produto-detalhe-conteudo {
+  padding: 14px 16px 16px;
+}
+
+.produto-detalhe-conteudo h1 {
+  margin: 0 0 6px;
+  color: #252525;
+  font-family: "PoppinsMedium", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.produto-detalhe-conteudo p {
+  margin: 0 0 10px;
+  color: #666666;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.produto-detalhe-conteudo strong {
+  color: #e8ad27;
+  font-size: 13px;
+}
+
+.produto-voltar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--color-secondary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.produto-voltar:hover,
+.produto-voltar:focus {
+  color: var(--color-secondary);
 }
