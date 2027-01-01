@@ -615,3 +615,65 @@ justify-content: center;
 .produto-voltar:focus {
   color: var(--color-secondary);
 }
+
+.pagina-produto .title-categoria {
+  margin-top: 8px;
+  color: var(--color-black);
+  font-family: "PoppinsRegular", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.pagina-produto .sub-title-categoria {
+  color: var(--color-text-out);
+  font-size: 12px;
+}
+
+.pagina-produto .card-opcionais {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--color-separate);
+  border-radius: 10px;
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.pagina-produto .infos-produto-opcional {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.pagina-produto .infos-produto-opcional p.name,
+.pagina-produto .infos-produto-opcional p.price {
+  margin: 0;
+  font-family: "PoppinsRegular", sans-serif;
+  font-size: 14px !important;
+  font-weight: normal;
+}
+
+.pagina-produto .infos-produto-opcional p.price {
+  color: var(--color-secondary);
+  white-space: nowrap;
+}
+
+.pagina-produto .container-check {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.pagina-produto .container-check input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-secondary);
+  cursor: pointer;
+}
